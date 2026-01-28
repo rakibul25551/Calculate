@@ -1,0 +1,42 @@
+@import "tailwindcss"; 
+.btn {
+  @apply h-14 rounded-xl text-lg font-semibold text-white 
+         bg-white/10 backdrop-blur-md 
+         shadow-md border border-white/20
+         transition-all duration-200 ease-in-out;
+}
+
+/* Hover & active */
+.btn:hover {
+  @apply bg-white/20 scale-105 shadow-xl;
+}
+
+.btn:active {
+  @apply scale-95 shadow-inner;
+}
+
+/* Number buttons */
+.btn:not(.btn-op):not(.btn-func):not(.btn-equal) {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+}
+
+/* Operator buttons */
+.btn-op {
+  background: linear-gradient(135deg, #f97316, #fb923c);
+}
+
+/* Function buttons (C, DEL) */
+.btn-func {
+  background: linear-gradient(135deg, #ef4444, #f87171);
+}
+
+/* Equal button */
+.btn-equal {
+  background: linear-gradient(135deg, #22c55e, #4ade80);
+  @apply text-2xl;
+}
+
+/* Glow effect on hover */
+.btn:hover {
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.25);
+}
